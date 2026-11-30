@@ -3387,6 +3387,39 @@
     }
   },
   {
+    "name": "denserepr-code-48M-EN-v1",
+    "full_name": "f4roukb/denserepr-code-48M-EN-v1",
+    "params": 47662464,
+    "max_tokens": 8192.0,
+    "embed_dim": 384,
+    "benchmarks": {
+      "RTEB_Code": {
+        "scores": {
+          "AppsRetrieval": 48.69
+        },
+        "avg": 48.69,
+        "n": 1,
+        "total": 7
+      },
+      "CoIR": {
+        "scores": {
+          "COIRCodeSearchNetRetrieval": 99.68,
+          "CodeFeedbackMT": 87.71,
+          "CodeFeedbackST": 83.4,
+          "CodeSearchNetCCRetrieval": 85.51,
+          "CodeTransOceanContest": 81.3,
+          "CodeTransOceanDL": 35.19,
+          "CosQA": 31.87,
+          "StackOverflowQA": 92.14,
+          "SyntheticText2SQL": 63.04
+        },
+        "avg": 73.32,
+        "n": 9,
+        "total": 9
+      }
+    }
+  },
+  {
     "name": "denserepr-code-48M-pretrain-EN-v1",
     "full_name": "f4roukb/denserepr-code-48M-pretrain-EN-v1",
     "params": 47662464,
@@ -7806,6 +7839,84 @@
     }
   },
   {
+    "name": "linkup-sparseup-embed-v1",
+    "full_name": "Linkup-Platform/linkup-sparseup-embed-v1",
+    "params": 149656770,
+    "max_tokens": 512.0,
+    "embed_dim": 50370,
+    "benchmarks": {
+      "Prose": {
+        "scores": {
+          "ArguAna": 56.53,
+          "ClimateFEVERHardNegatives": 38.25,
+          "FEVERHardNegatives": 91.5,
+          "FiQA2018": 46.9,
+          "HotpotQAHardNegatives": 77.58,
+          "TRECCOVID": 77.8,
+          "Touche2020Retrieval.v3": 65.75,
+          "SCIDOCS": 18.48,
+          "CQADupstackGamingRetrieval": 55.99,
+          "CQADupstackUnixRetrieval": 39.68
+        },
+        "avg": 56.85,
+        "n": 10,
+        "total": 10
+      }
+    }
+  },
+  {
+    "name": "linkup-sparseup-embed-v2",
+    "full_name": "Linkup-Platform/linkup-sparseup-embed-v2",
+    "params": 149656770,
+    "max_tokens": 8192.0,
+    "embed_dim": 50370,
+    "benchmarks": {
+      "Prose": {
+        "scores": {
+          "ArguAna": 56.05,
+          "ClimateFEVERHardNegatives": 41.67,
+          "FEVERHardNegatives": 92.45,
+          "FiQA2018": 50.87,
+          "HotpotQAHardNegatives": 79.94,
+          "TRECCOVID": 79.2,
+          "Touche2020Retrieval.v3": 71.7,
+          "SCIDOCS": 20.33,
+          "CQADupstackGamingRetrieval": 60.26,
+          "CQADupstackUnixRetrieval": 44.64
+        },
+        "avg": 59.71,
+        "n": 10,
+        "total": 10
+      }
+    }
+  },
+  {
+    "name": "linkup-sparseup-embed-v2-pretrain",
+    "full_name": "Linkup-Platform/linkup-sparseup-embed-v2-pretrain",
+    "params": 149656770,
+    "max_tokens": 8192.0,
+    "embed_dim": 50370,
+    "benchmarks": {
+      "Prose": {
+        "scores": {
+          "ArguAna": 56.44,
+          "ClimateFEVERHardNegatives": 25.07,
+          "FEVERHardNegatives": 78.5,
+          "FiQA2018": 51.99,
+          "HotpotQAHardNegatives": 68.01,
+          "TRECCOVID": 67.31,
+          "Touche2020Retrieval.v3": 50.47,
+          "SCIDOCS": 24.34,
+          "CQADupstackGamingRetrieval": 64.51,
+          "CQADupstackUnixRetrieval": 48.77
+        },
+        "avg": 53.54,
+        "n": 10,
+        "total": 10
+      }
+    }
+  },
+  {
     "name": "NightOwl-CodeEmbedding",
     "full_name": "Shuu12121/NightOwl-CodeEmbedding",
     "params": 150779136,
@@ -8213,23 +8324,6 @@
     }
   },
   {
-    "name": "linkup-sparseup-embed-v1",
-    "full_name": "Linkup-Platform/linkup-sparseup-embed-v1",
-    "params": 188391300,
-    "max_tokens": 512.0,
-    "embed_dim": 50370,
-    "benchmarks": {
-      "Prose": {
-        "scores": {
-          "ArguAna": 56.47
-        },
-        "avg": 56.47,
-        "n": 1,
-        "total": 10
-      }
-    }
-  },
-  {
     "name": "bekko-static-embedding-v1",
     "full_name": "hotchpotch/bekko-static-embedding-v1",
     "params": 204800000,
@@ -8386,6 +8480,28 @@
         "avg": 1.24,
         "n": 1,
         "total": 7
+      }
+    }
+  },
+  {
+    "name": "NeoMME-260M-Retriever",
+    "full_name": "Hcompany/NeoMME-260M-Retriever",
+    "params": 263068978,
+    "max_tokens": 16384.0,
+    "embed_dim": 128,
+    "benchmarks": {
+      "Prose": {
+        "scores": {
+          "ArguAna": 42.27,
+          "FiQA2018": 36.7,
+          "TRECCOVID": 76.52,
+          "SCIDOCS": 15.24,
+          "CQADupstackGamingRetrieval": 51.51,
+          "CQADupstackUnixRetrieval": 33.89
+        },
+        "avg": 42.69,
+        "n": 6,
+        "total": 10
       }
     }
   },
@@ -13985,6 +14101,28 @@
         },
         "avg": 44.66,
         "n": 10,
+        "total": 10
+      }
+    }
+  },
+  {
+    "name": "NeoMME-800M-Retriever",
+    "full_name": "Hcompany/NeoMME-800M-Retriever",
+    "params": 793944408,
+    "max_tokens": 16384.0,
+    "embed_dim": 128,
+    "benchmarks": {
+      "Prose": {
+        "scores": {
+          "ArguAna": 46.68,
+          "FiQA2018": 40.66,
+          "TRECCOVID": 76.17,
+          "SCIDOCS": 16.07,
+          "CQADupstackGamingRetrieval": 53.76,
+          "CQADupstackUnixRetrieval": 36.58
+        },
+        "avg": 44.99,
+        "n": 6,
         "total": 10
       }
     }
