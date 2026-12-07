@@ -3395,10 +3395,15 @@
     "benchmarks": {
       "RTEB_Code": {
         "scores": {
-          "AppsRetrieval": 48.69
+          "AppsRetrieval": 48.69,
+          "DS1000Retrieval": 55.01,
+          "FreshStackRetrieval": 30.08,
+          "HumanEvalRetrieval": 84.98,
+          "MBPPRetrieval": 83.54,
+          "WikiSQLRetrieval": 98.01
         },
-        "avg": 48.69,
-        "n": 1,
+        "avg": 66.72,
+        "n": 6,
         "total": 7
       },
       "CoIR": {
@@ -3414,6 +3419,44 @@
           "SyntheticText2SQL": 63.04
         },
         "avg": 73.32,
+        "n": 9,
+        "total": 9
+      }
+    }
+  },
+  {
+    "name": "denserepr-code-48M-EN-v1.1-matryoshka",
+    "full_name": "f4roukb/denserepr-code-48M-EN-v1.1-matryoshka",
+    "params": 47662464,
+    "max_tokens": 8192.0,
+    "embed_dim": 384,
+    "benchmarks": {
+      "RTEB_Code": {
+        "scores": {
+          "AppsRetrieval": 60.32,
+          "DS1000Retrieval": 52.35,
+          "FreshStackRetrieval": 28.62,
+          "HumanEvalRetrieval": 87.34,
+          "MBPPRetrieval": 84.58,
+          "WikiSQLRetrieval": 97.82
+        },
+        "avg": 68.5,
+        "n": 6,
+        "total": 7
+      },
+      "CoIR": {
+        "scores": {
+          "COIRCodeSearchNetRetrieval": 99.74,
+          "CodeFeedbackMT": 90.11,
+          "CodeFeedbackST": 84.1,
+          "CodeSearchNetCCRetrieval": 89.88,
+          "CodeTransOceanContest": 81.84,
+          "CodeTransOceanDL": 35.72,
+          "CosQA": 35.45,
+          "StackOverflowQA": 92.4,
+          "SyntheticText2SQL": 63.8
+        },
+        "avg": 74.78,
         "n": 9,
         "total": 9
       }
